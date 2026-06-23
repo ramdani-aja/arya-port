@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar Bootstrap</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Style CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Script JS -->
+     <script src="js/script.js"></script>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand" href="#">
+                🚀 AryaDev
+            </a>
+
+            <!-- Tombol Menu HP -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu -->
+            <div class="collapse navbar-collapse" id="navbarMenu">
+
+                <!-- Menu Kiri -->
+                <ul class="navbar-nav ms-auto gap-4">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#Home">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#Tentang">
+                            Tentang
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#project">
+                            Project
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#Layanan">
+                            Layanan
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#Kontak">
+                            Kontak
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- Section Home -->
+<section class="py-5 bg-light" id="Home">
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <!-- Teks -->
+            <div class="col-md-6" >
+                <h1 class="display-4 fw-bold">
+                    Halo, Saya Arya 👋
+                </h1>
+
+                <p class="lead">
+                    Saya seorang Web Developer yang sedang belajar
+                    membuat website modern menggunakan HTML, CSS,
+                    Bootstrap, PHP, dan MySQL.
+                </p>
+
+                <!-- Medsos -->
+                <div class="fs-3">
+                    <a href="https://github.com/ramdani-aja"><i class="fa-brands fa-github text-dark"></i></a>
+                    <a href="https://www.linkedin.com/in/arya-ramdani-014239391/?skipRedirect=true"><i class="fa-brands fa-linkedin"></i></a> </div>
+
+
+                <a href="#project" class="btn btn-primary btn-lg me-2">
+                    Lihat Project
+                </a>
+
+                <a href="#Kontak" class="btn btn-outline-primary btn-lg">
+                    Hubungi Saya
+                </a>
+            </div>
+
+            <!-- Gambar -->
+            <div class="col-md-6 text-center">
+                <img src="img/arya-ramdani.jpg"
+                     class="img-fluid rounded-5 w-50 shadow"
+                     alt="Foto Profil">
+            </div>
+
+            
+        </div>
+
+    </div>
+</section>
+
+<!-- Section Tentang -->
+<section id="Tentang" class="py-5">
+    <div class="container">
+
+        <!-- Judul -->
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Tentang Saya</h2>
+            <p class="text-muted">
+                Kenali lebih dekat siapa saya
+            </p>
+        </div>
+
+        <div class="row align-items-center">
+
+            <!-- Foto -->
+            <div class="col-md-4 text-center mb-4">
+                <img src="img/arya-ramdani.jpg"
+                     alt="Foto Profil"
+                     class="img-fluid rounded-5 shadow">
+            </div>
+
+            <!-- Deskripsi -->
+            <div class="col-md-8 bg-">
+                <div class="w-75 ms-5">
+                    <h3>Halo, Saya Arya 👋</h3>
+
+                    <p>
+                        Saya adalah seorang pelajar yang tertarik di bidang
+                        pengembangan website. Saat ini saya sedang belajar
+                        HTML, CSS, Bootstrap, PHP, MySQL, dan JavaScript
+                        untuk menjadi seorang Web Developer.
+                    </p>
+
+                    <p>
+                        Saya senang mempelajari teknologi baru, membangun
+                        project, dan terus mengembangkan kemampuan dalam
+                        dunia pemrograman.
+                    </p>
+
+                    <div class="row mt-4">
+
+                        <div class="col-sm-6">
+                            <p><strong>Nama :</strong> Arya</p>
+                            <p><strong>Status :</strong> Pelajar</p>
+                        </div>
+
+                        <div class="col-sm-6">
+                            <p><strong>Bidang :</strong> Web Development</p>
+                            <p><strong>Pengalaman :</strong> Pemula</p>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Section Project -->
+
+<!-- Section Project & Skill -->
+<section id="project" class="py-5 bg-light">
+    <div class="container">
+
+        <!-- Judul -->
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Project & Skill</h2>
+            <p class="text-muted">
+                Teknologi yang saya kuasai dan project yang pernah saya buat
+            </p>
+        </div>
+
+        <!-- Skill -->
+        <div class="mb-5">
+            <h3 class="text-center mb-4">💻 Skill Pemrograman</h3>
+
+            <div class="row g-3">
+
+                <div class="col-md-2 col-6">
+                    <div class="card text-center shadow p-3">
+                        <h1>🌐</h1>
+                        <h5>HTML</h5>
+                    </div>
+                </div>
+
+                <div class="col-md-2 col-6">
+                    <div class="card text-center shadow p-3">
+                        <h1>🎨</h1>
+                        <h5>CSS</h5>
+                    </div>
+                </div>
+
+                <div class="col-md-2 col-6 ">
+                    <div class="card text-center shadow p-3">
+                        <h1>⚡</h1>
+                        <h5>JavaScript</h5>
+                    </div>
+                </div>
+
+                <div class="col-md-2 col-6 ">
+                    <div class="card text-center shadow p-3">
+                        <h1>🐘</h1>
+                        <h5>PHP</h5>
+                    </div>
+                </div>
+
+                <div class="col-md-2 col-6 ">
+                    <div class="card text-center shadow p-3">
+                        <h1>🅱️</h1>
+                        <h5>Bootstrap</h5>
+                    </div>
+                </div>
+
+                <div class="col-md-2 col-6">
+                    <div class="card text-center shadow p-3">
+                        <h1>🗄️</h1>
+                        <h5>SQL</h5>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Project -->
+        <div class="mb-5">
+            <h3 class="text-center mb-4">🚀 Project Saya</h3>
+
+            <div class="row g-4">
+
+                <!-- Project 1 -->
+                <div class="col-md-4">
+                    <div class="card shadow h-100">
+                        <img src="img/monitoring-stok-gudang.png"
+                             class="card-img-top"
+                             alt="Project">
+
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                Monitoring Stok Gudang
+                            </h5>
+
+                            <p class="card-text">
+                                Website Monitoring stok Gudang Makanan yang dibuat menggunakan HTML, CSS, dan JS
+                            </p>
+
+                            <span class="badge fs-3" style="color: rgb(255, 98, 0);"><i class="fa-brands fa-html5"></i></span>
+                            <span class="badge fs-3" style="color: rgb(54, 54, 255);"><i class="fa-brands fa-css3-alt"></i></span>
+                            <span class="badge fs-3" style="color: yellow;"><i class="fa-brands fa-js"></i></span>
+
+                            <div class="mt-3">
+                                <a href="https://ramdani-aja.github.io/PROJEKSAS/" class="btn btn-primary btn-sm">
+                                    Lihat Project
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="col-md-4">
+                    <div class="card shadow h-100">
+                        <img src="img/portfolio.png"
+                             class="card-img-top"
+                             alt="Project">
+
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                Website Portfolio
+                            </h5>
+
+                            <p class="card-text">
+                                Website portfolio pribadi yang dibuat
+                                menggunakan HTML, CSS, dan Bootstrap.
+                            </p>
+
+                            <span class="badge fs-3" style="color: rgb(255, 98, 0);"><i class="fa-brands fa-html5"></i></span>
+                            <span class="badge fs-3" style="color: rgb(54, 54, 255);"><i class="fa-brands fa-css3-alt"></i></span>
+                            <span class="badge fs-3" style="color: #7952b3;"><i class="fa-brands fa-bootstrap"></i></span>
+
+                            <div class="mt-3">
+                                <a href="#" class="btn btn-primary btn-sm">
+                                    Lihat Project
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="col-md-4">
+                    <div class="card shadow h-100">
+                        <img src="img/project3.jpg"
+                             class="card-img-top"
+                             alt="Project">
+
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                Sistem Login
+                            </h5>
+
+                            <p class="card-text">
+                                Sistem login multi user menggunakan
+                                PHP dan MySQL.
+                            </p>
+
+                            <span class="badge bg-primary">PHP</span>
+                            <span class="badge bg-success">SQL</span>
+
+                            <div class="mt-3">
+                                <a href="#" class="btn btn-primary btn-sm">
+                                    Lihat Project
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Sertifikat -->
+        <div>
+            <h3 class="text-center mb-4">🏆 Sertifikat</h3>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="card shadow">
+                        <img src="img/sertifikat1.jpg"
+                             class="card-img-top"
+                             alt="Sertifikat">
+
+                        <div class="card-body text-center">
+                            <h5>Belajar HTML & CSS</h5>
+
+                            <a href="img/sertifikat1.jpg"
+                               target="_blank"
+                               class="btn btn-success">
+                                Lihat Sertifikat
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card shadow">
+                        <img src="img/sertifikat2.jpg"
+                             class="card-img-top"
+                             alt="Sertifikat">
+
+                        <div class="card-body text-center">
+                            <h5>Belajar PHP Dasar</h5>
+
+                            <a href="img/sertifikat2.jpg"
+                               target="_blank"
+                               class="btn btn-success">
+                                Lihat Sertifikat
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card shadow">
+                        <img src="img/sertifikat3.jpg"
+                             class="card-img-top"
+                             alt="Sertifikat">
+
+                        <div class="card-body text-center">
+                            <h5>Bootstrap Fundamental</h5>
+
+                            <a href="img/sertifikat3.jpg"
+                               target="_blank"
+                               class="btn btn-success">
+                                Lihat Sertifikat
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Section Layanan -->
+<section id="Layanan" class="py-5 bg-light">
+    <div class="container">
+
+        <!-- Judul -->
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Layanan</h2>
+            <p class="text-muted">
+                Beberapa layanan yang saya tawarkan
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Layanan 1 -->
+            <div class="col-md-4">
+                <div class="card shadow h-100 text-center p-4">
+                    <div class="card-body">
+                        <h1>💻</h1>
+                        <h4 class="card-title mt-3">
+                            Web Development
+                        </h4>
+                        <p class="card-text">
+                            Membuat website modern, responsif, dan
+                            mudah digunakan menggunakan teknologi
+                            terbaru.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Layanan 2 -->
+            <div class="col-md-4">
+                <div class="card shadow h-100 text-center p-4">
+                    <div class="card-body">
+                        <h1>🎨</h1>
+                        <h4 class="card-title mt-3">
+                            UI/UX Design
+                        </h4>
+                        <p class="card-text">
+                            Mendesain tampilan website yang menarik,
+                            sederhana, dan nyaman digunakan oleh pengguna.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Layanan 3 -->
+            <div class="col-md-4">
+                <div class="card shadow h-100 text-center p-4">
+                    <div class="card-body">
+                        <h1>⚙️</h1>
+                        <h4 class="card-title mt-3">
+                            Maintenance
+                        </h4>
+                        <p class="card-text">
+                            Melakukan perawatan, perbaikan, dan
+                            pengembangan website agar tetap berjalan
+                            dengan baik.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Section Kontak -->
+<section id="Kontak" class="py-5">
+    <div class="container">
+
+        <!-- Judul -->
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Hubungi Saya</h2>
+            <p class="text-muted">
+                Silakan hubungi saya jika ingin bekerja sama atau bertanya.
+            </p>
+        </div>
+
+        <div class="row justify-content-center">
+
+            <div class="col-md-8">
+
+                <div class="card shadow p-4">
+                    <form>
+
+                        <div class="mb-3">
+                            <label class="form-label">Nama</label>
+                            <input type="text"
+                                   class="form-control"
+                                   placeholder="Masukkan nama Anda"
+                                   id="nama">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email"
+                                   class="form-control"
+                                   placeholder="Masukkan email Anda"
+                                   id="email">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Pesan</label>
+                            <textarea class="form-control"
+                                      rows="5"
+                                      placeholder="Tulis pesan Anda"
+                                      id="pesan"></textarea>
+                        </div>
+
+                        <button type="submit" id="Kirim" class="btn btn-primary" onclick="kirimWA()">
+                            Kirim Pesan
+                        </button>
+
+                    </form>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-white py-4">
+    <div class="container">
+
+        <div class="row">
+
+            <!-- Tentang -->
+            <div class="col-md-4 mb-3">
+                <h5>👨‍💻 AryaDev</h5>
+                <p>
+                    Website portofolio pribadi untuk menampilkan
+                    project, skill, dan layanan yang saya miliki.
+                </p>
+            </div>
+
+            <!-- Menu -->
+            <div class="col-md-4 mb-3">
+                <h5>Menu</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#home" class="text-white text-decoration-none">Home</a></li>
+                    <li><a href="#tentang" class="text-white text-decoration-none">Tentang</a></li>
+                    <li><a href="#layanan" class="text-white text-decoration-none">Layanan</a></li>
+                    <li><a href="#kontak" class="text-white text-decoration-none">Kontak</a></li>
+                </ul>
+            </div>
+
+            <!-- Sosial Media -->
+            <div class="col-md-4 mb-3">
+                <h5>Sosial Media</h5>
+                <p>📧 email@gmail.com</p>
+                <p>📱 +62 812-3456-7890</p>
+                <p>🌐 www.aryadev.com</p>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="text-center">
+            <p class="mb-0">
+                © 2026 AryaDev. All Rights Reserved.
+            </p>
+        </div>
+
+    </div>
+</footer>
+</body>
+</html>
